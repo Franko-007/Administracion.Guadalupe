@@ -31,6 +31,19 @@
         .space-btn {
             text-decoration: none;
         }
+        /* Botones de espacios centrados (se ajustan a 1 columna en pantallas angostas) */
+        .space-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .space-buttons .space-btn {
+            flex: 0 1 380px;
+            max-width: 100%;
+            box-sizing: border-box;
+            text-align: center;
+        }
         #btn-top {
             position: fixed;
             bottom: 25px;
